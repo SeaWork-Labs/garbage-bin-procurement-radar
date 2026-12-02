@@ -1,0 +1,22 @@
+version: "3.1.1"
+display_name: "保标·垃圾桶商机雷达"
+display_name_en: "Garbage Bin Procurement Radar"
+short_description: "查询垃圾桶与分类收集容器采购线索，区分产品采购和收运服务"
+description: "查询垃圾桶、分类收集箱及相关容器设备的公开采购公告。默认近30天第1页；分析默认近6个月并披露样本覆盖和金额口径。区分产品供货、安装、垃圾收运与末端处理，不将宽泛关键词命中视为商机。"
+default_prompt: "使用 $garbage-bin-procurement-radar 查找垃圾桶及分类收集容器采购线索，默认近30天第1页，保留来源并标注采购范围与待核验事项。"
+examples_zh:
+  - "查全国近30天垃圾分类桶、户外垃圾箱采购公告，先看第1页，列出标题、地区、采购人、数量（如有）和原文链接。"
+  - "查某省学校、公园和机关的垃圾桶采购线索，区分容器供货、安装和垃圾清运服务，标注待核验项。"
+  - "分析广东近6个月垃圾桶及分类收集箱采购样本，按场景和公告阶段整理，披露样本覆盖及金额口径。"
+examples_en:
+  - "Find waste-sorting bins and outdoor waste-container procurement notices nationwide from the past 30 days. Start with page one and show title, region, purchaser, stated quantities, and source link."
+  - "Find waste-bin procurement leads for schools, parks, and public agencies in a specified province. Distinguish container supply and installation from waste-hauling services, and flag items to verify."
+  - "Analyze waste-bin and sorting-container procurement samples in Guangdong over the past six months. Organize by use case and notice stage, and disclose coverage and amount definitions."
+interface:
+  display_name: "保标·垃圾桶商机雷达"
+  short_description: "查询垃圾桶与分类收集容器采购线索，区分产品采购和收运服务"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $garbage-bin-procurement-radar 查找垃圾桶采购线索，默认近30天第1页，保留来源并标注范围。"
+policy:
+  allow_implicit_invocation: true
